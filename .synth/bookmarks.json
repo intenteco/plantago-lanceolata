@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-plantago-lanceolata",
+      "url": "https://id.biodiversity.org.au/node/apni/2899343",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Plantago lanceolata"
+    },
+    {
+      "id": "gbif-plantago-lanceolata",
+      "url": "https://www.gbif.org/species/8208358",
+      "kind": "page",
+      "title": "GBIF - Plantago lanceolata L."
+    },
+    {
+      "id": "ala-plantago-lanceolata",
+      "url": "https://bie.ala.org.au/search?q=Plantago+lanceolata",
+      "kind": "page",
+      "title": "ALA species page search - Plantago lanceolata"
+    },
+    {
+      "id": "vicflora-plantago-lanceolata",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Plantago+lanceolata",
+      "kind": "page",
+      "title": "VicFlora - Plantago lanceolata"
+    },
+    {
+      "id": "plantnet-plantago-lanceolata",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Plantago+lanceolata",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Plantago lanceolata"
+    },
+    {
+      "id": "austraits-plantago-lanceolata",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-plantago-lanceolata",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Plantago%20lanceolata%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}

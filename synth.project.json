@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v1",
+  "name": "plantago-lanceolata",
+  "brief": "Plantago lanceolata L. (Ribwort Plantain) - SE Australian groundcover (herb, naturalised) ontology, parametric multi-part CAD and Hypermedia (.hmc) production repository (WEB-WP-16G).",
+  "sources": [
+    "manifest.q42.yaml",
+    "ontology",
+    "source",
+    "dossier"
+  ],
+  "working": "previews",
+  "delivered": "dist"
+}
