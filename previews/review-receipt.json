@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 113688,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\plantago-lanceolata-16g-20261120-230056-300-08351b\\plantago-lanceolata.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/plantago-lanceolata-16g-20261120-230056-300-08351b/plantago-lanceolata.10d",
     "sha256": "3ba8770a95c53ed9d9bf5647aa67fd8ebc1eb4e3bd9625cb29d0391467b56d60"
   },
   "textures": {

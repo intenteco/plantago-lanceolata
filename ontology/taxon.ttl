@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:plantago_lanceolata:organ:> .
 
 qualia:plantago_lanceolata a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:plantago_lanceolata> , <did:q42:taxon:plantago-lanceolata> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:plantago_lanceolata> , <did:q42:taxon:plantago-lanceolata> ;
     rdfs:label "Ribwort Plantain"@en , "Plantago lanceolata L."@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Plantago lanceolata L." ;
@@ -31,7 +31,7 @@ qualia:plantago_lanceolata a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2899343> ;
     q42:alaMatch "Plantago lanceolata [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/8208358> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/8208358> ;
     q42:alaOccurrenceRecords "52794"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "21110"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "20598"^^xsd:integer ] ;

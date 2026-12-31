@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:plantago-lanceolata:> .
 
 qualia:plantago_lanceolata a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:plantago_lanceolata> , <did:q42:taxon:plantago-lanceolata> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:plantago_lanceolata> , <did:q42:taxon:plantago-lanceolata> ;
     dct:title "Plantago lanceolata L. (Ribwort Plantain) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;
