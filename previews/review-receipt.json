@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 531968,
-    "path": "\\\\?\\C:\\github\\eco-intent\\plantago-lanceolata\\dist\\plantago-lanceolata-pbr.10d",
+    "path": "plantago-lanceolata/dist/plantago-lanceolata-pbr.10d",
     "sha256": "af91ebdb6e6d2d16a9c0506896202b220d0d7e52ad29da306482d1e6e0e97e59"
   },
   "textures": {
     "asset_key": "outputs/plantago-lanceolata-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\plantago-lanceolata\\dist\\plantago-lanceolata.hmc",
+    "hmc_path": "plantago-lanceolata/dist/plantago-lanceolata.hmc",
     "hmc_sha256": "1567ec6eee4611c4647553a5e7ec9f66a0a7f22b928c0f378d4ff2398a272193",
     "requested": 0,
     "resident": 0
